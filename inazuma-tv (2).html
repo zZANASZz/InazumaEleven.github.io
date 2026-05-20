@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inazuma TV — Tous les épisodes VF</title>
+<!-- FAVICON SVG éclair -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23080c18'/><polygon points='19,3 10,18 16,18 13,29 23,13 17,13' fill='%23e8c640'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;600&family=Barlow+Condensed:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#080c18;--bg2:#0d1220;--card:#121828;--card2:#18203a;
+  --gold:#e8c640;--gold2:#f5d96a;--blue:#3a8fff;
+  --text:#eef2ff;--muted:#6a7a9a;
+  --border:rgba(255,255,255,0.06);--gold-glow:rgba(232,198,64,0.12);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--text);font-family:'Barlow',sans-serif;font-weight:300;min-height:100vh;overflow-x:hidden;}
+
+/* HEADER */
+header{position:fixed;top:0;left:0;right:0;z-index:200;height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 1.5rem;background:rgba(8,12,24,0.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--border);}
+.logo{font-family:'Bebas Neue',sans-serif;font-size:1.65rem;letter-spacing:3px;color:var(--gold);cursor:pointer;flex-shrink:0;}
+.logo span{color:var(--text);}
+.header-search{flex:1;max-width:340px;margin:0 1.2rem;position:relative;}
+.header-search input{width:100%;background:rgba(255,255,255,0.06);border:1px solid var(--border);color:var(--text);font-family:'Barlow',sans-serif;font-size:0.84rem;padding:0.42rem 0.9rem 0.42rem 2.3rem;border-radius:6px;transition:all 0.2s;}
+.header-search input::placeholder{color:var(--muted);}
+.header-search input:focus{outline:none;border-color:rgba(232,198,64,0.4);background:rgba(255,255,255,0.09);}
+.hsi{position:absolute;left:0.72rem;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none;}
+.hsi svg{width:13px;height:13px;display:block;}
+.nav-links{display:flex;gap:0.05rem;flex-shrink:0;}
+.nav-btn{background:none;border:none;color:var(--muted);font-family:'Barlow Condensed',sans-serif;font-size:0.76rem;letter-spacing:1px;text-transform:uppercase;padding:0.32rem 0.65rem;cursor:pointer;border-radius:4px;transition:all 0.2s;white-space:nowrap;}
+.nav-btn:hover,.nav-btn.active{color:var(--gold);background:var(--gold-glow);}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none;}
+.hamburger span{display:block;width:22px;height:2px;background:var(--text);border-radius:2px;transition:all 0.3s;}
+
+/* MOBILE MENU */
+.mobile-menu{display:none;position:fixed;top:56px;left:0;right:0;bottom:0;z-index:190;background:rgba(8,12,24,0.98);backdrop-filter:blur(20px);flex-direction:column;align-items:center;justify-content:center;gap:1.2rem;opacity:0;pointer-events:none;transition:opacity 0.3s;}
+.mobile-menu.open{opacity:1;pointer-events:all;}
+.mob-btn{background:none;border:none;color:var(--text);font-family:'Bebas Neue',sans-serif;font-size:2rem;letter-spacing:4px;cursor:pointer;padding:0.4rem 1.5rem;transition:color 0.2s;}
+.mob-btn:hover{color:var(--gold);}
+.mob-search{width:82%;position:relative;margin-bottom:0.8rem;}
+.mob-search input{width:100%;background:rgba(255,255,255,0.08);border:1px solid var(--border);color:var(--text);font-family:'Barlow',sans-serif;font-size:1rem;padding:0.7rem 1rem 0.7rem 2.8rem;border-radius:8px;}
+.mob-search input::placeholder{color:var(--muted);}
+.mob-search input:focus{outline:none;border-color:rgba(232,198,64,0.4);}
+.mob-si{position:absolute;left:0.9rem;top:50%;transform:translateY(-50%);color:var(--muted);}
+.mob-si svg{width:17px;height:17px;display:block;}
+
+/* PAGES */
+.page{display:none;padding-top:56px;}
+.page.active{display:block;}
+
+/* HOME HERO */
+.home-hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem 1.5rem;position:relative;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 30%,rgba(58,143,255,0.07) 0%,transparent 70%),radial-gradient(ellipse 60% 40% at 20% 80%,rgba(232,198,64,0.05) 0%,transparent 60%);}
+.hero-lines{position:absolute;inset:0;background-image:repeating-linear-gradient(0deg,transparent,transparent 39px,rgba(255,255,255,0.013) 40px),repeating-linear-gradient(90deg,transparent,transparent 39px,rgba(255,255,255,0.013) 40px);}
+.hero-content{position:relative;z-index:1;}
+.hero-eyebrow{font-family:'Barlow Condensed',sans-serif;font-size:0.74rem;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:1.1rem;opacity:0;animation:fadeUp 0.6s 0.2s forwards;}
+.hero-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(4rem,16vw,10rem);letter-spacing:4px;line-height:0.9;opacity:0;animation:fadeUp 0.7s 0.35s forwards;}
+.hero-title em{font-style:normal;color:var(--gold);}
+.hero-title .eleven{display:block;font-size:clamp(2.4rem,10vw,6.5rem);letter-spacing:8px;color:var(--text);}
+.hero-sub{font-size:clamp(0.88rem,2.5vw,1.05rem);color:var(--muted);margin-top:1.4rem;line-height:1.65;max-width:480px;opacity:0;animation:fadeUp 0.7s 0.5s forwards;}
+.hero-stats{display:flex;gap:2rem;justify-content:center;flex-wrap:wrap;margin-top:2.2rem;opacity:0;animation:fadeUp 0.7s 0.65s forwards;}
+.hero-stat-num{font-family:'Bebas Neue',sans-serif;font-size:2.1rem;color:var(--gold);line-height:1;}
+.hero-stat-label{font-family:'Barlow Condensed',sans-serif;font-size:0.68rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-top:0.15rem;}
+.hero-cta{margin-top:2.2rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;opacity:0;animation:fadeUp 0.7s 0.8s forwards;}
+.btn-gold{background:var(--gold);color:#08090f;font-family:'Barlow Condensed',sans-serif;font-size:0.88rem;letter-spacing:2px;text-transform:uppercase;font-weight:600;padding:0.72rem 1.8rem;border-radius:6px;border:none;cursor:pointer;transition:all 0.2s;}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-1px);}
+.btn-ghost{background:rgba(255,255,255,0.06);color:var(--text);font-family:'Barlow Condensed',sans-serif;font-size:0.88rem;letter-spacing:2px;text-transform:uppercase;padding:0.72rem 1.8rem;border-radius:6px;border:1px solid var(--border);cursor:pointer;transition:all 0.2s;}
+.btn-ghost:hover{border-color:rgba(255,255,255,0.18);background:rgba(255,255,255,0.1);}
+
+/* RESUME BANNER */
+#resume-banner{display:none;margin:0 auto;max-width:600px;margin-top:1.5rem;}
+.resume-card{background:rgba(232,198,64,0.08);border:1px solid rgba(232,198,64,0.25);border-radius:10px;padding:1rem 1.4rem;display:flex;align-items:center;gap:1rem;cursor:pointer;transition:all 0.2s;}
+.resume-card:hover{background:rgba(232,198,64,0.14);border-color:rgba(232,198,64,0.45);}
+.resume-icon{font-size:1.6rem;flex-shrink:0;}
+.resume-text{flex:1;min-width:0;}
+.resume-label{font-family:'Barlow Condensed',sans-serif;font-size:0.7rem;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:0.2rem;}
+.resume-title{font-size:0.9rem;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.resume-sub{font-size:0.78rem;color:var(--muted);margin-top:0.1rem;}
+.resume-arrow svg{width:18px;height:18px;display:block;color:var(--gold);}
+
+/* SERIES GRID */
+.home-series{padding:3.5rem 1.5rem 5rem;max-width:1100px;margin:0 auto;}
+.section-label{font-family:'Barlow Condensed',sans-serif;font-size:0.7rem;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem;}
+.section-title{font-family:'Bebas Neue',sans-serif;font-size:2.1rem;letter-spacing:2px;margin-bottom:1.8rem;}
+.series-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.1rem;}
+.series-card{background:var(--card);border:1px solid var(--border);border-radius:10px;overflow:hidden;cursor:pointer;transition:all 0.24s;position:relative;}
+.series-card:hover{transform:translateY(-4px);border-color:rgba(232,198,64,0.22);background:var(--card2);}
+.sc-accent{height:3px;}
+.sc-body{padding:1.1rem 1.2rem;}
+.sc-tag{font-family:'Barlow Condensed',sans-serif;font-size:0.67rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:0.35rem;}
+.sc-title{font-family:'Bebas Neue',sans-serif;font-size:1.45rem;letter-spacing:1px;margin-bottom:0.28rem;}
+.sc-desc{font-size:0.8rem;color:var(--muted);line-height:1.5;margin-bottom:0.9rem;}
+.sc-footer{display:flex;align-items:center;justify-content:space-between;}
+.sc-eps{font-family:'Barlow Condensed',sans-serif;font-size:0.7rem;letter-spacing:1px;text-transform:uppercase;color:var(--muted);}
+.sc-arrow{width:26px;height:26px;background:rgba(232,198,64,0.1);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:all 0.2s;}
+.series-card:hover .sc-arrow{background:var(--gold);}
+.sc-arrow svg{width:11px;height:11px;stroke:currentColor;}
+.sc-progress{position:absolute;top:0.7rem;right:0.7rem;background:var(--gold);color:#08090f;font-family:'Barlow Condensed',sans-serif;font-size:0.62rem;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;padding:0.18rem 0.55rem;border-radius:10px;}
+
+/* EPISODES PAGE */
+.eps-hero{padding:2rem 1.5rem 1.2rem;background:linear-gradient(180deg,rgba(13,18,32,1) 0%,var(--bg) 100%);border-bottom:1px solid var(--border);}
+.eps-hero-inner{max-width:1200px;margin:0 auto;}
+.eps-title-row{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:0.8rem;margin-bottom:1.1rem;}
+.eps-main-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(1.7rem,5vw,2.8rem);letter-spacing:2px;line-height:1;}
+.eps-main-sub{color:var(--muted);font-size:0.82rem;margin-top:0.25rem;}
+.ep-count-badge{font-family:'Barlow Condensed',sans-serif;font-size:0.7rem;letter-spacing:2px;text-transform:uppercase;background:var(--gold-glow);color:var(--gold);border:1px solid rgba(232,198,64,0.22);padding:0.28rem 0.75rem;border-radius:4px;white-space:nowrap;flex-shrink:0;}
+.stabs{display:flex;gap:0.35rem;flex-wrap:wrap;overflow-x:auto;padding-bottom:0.15rem;}
+.stabs::-webkit-scrollbar{height:2px;}
+.stabs::-webkit-scrollbar-thumb{background:var(--border);}
+.stab{font-family:'Barlow Condensed',sans-serif;font-size:0.76rem;letter-spacing:1px;text-transform:uppercase;background:none;border:1px solid var(--border);color:var(--muted);padding:0.4rem 0.9rem;border-radius:20px;cursor:pointer;transition:all 0.2s;white-space:nowrap;position:relative;}
+.stab:hover{color:var(--text);border-color:rgba(255,255,255,0.15);}
+.stab.active{color:var(--gold);border-color:rgba(232,198,64,0.38);background:var(--gold-glow);}
+.stab-dot{display:inline-block;width:6px;height:6px;background:var(--gold);border-radius:50%;margin-left:5px;vertical-align:middle;}
+
+/* EPISODE GRID */
+.episode-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:0.85rem;padding:1.4rem;}
+@media(min-width:500px){.episode-grid{grid-template-columns:repeat(auto-fill,minmax(175px,1fr));}}
+.ep-card{background:var(--card);border:1px solid var(--border);border-radius:8px;overflow:hidden;cursor:pointer;transition:all 0.22s;position:relative;}
+.ep-card:hover{background:var(--card2);border-color:rgba(232,198,64,0.18);transform:translateY(-2px);}
+.ep-card.playing{border-color:var(--gold);background:rgba(232,198,64,0.04);}
+.ep-card.watched::after{content:'✓';position:absolute;top:6px;right:6px;background:rgba(232,198,64,0.9);color:#08090f;font-size:0.6rem;font-weight:700;width:16px;height:16px;border-radius:50%;display:flex;align-items:center;justify-content:center;line-height:16px;text-align:center;}
+.ep-thumb{width:100%;aspect-ratio:16/9;background:#0a0f1e;position:relative;overflow:hidden;}
+.ep-thumb img{width:100%;height:100%;object-fit:cover;opacity:0.72;transition:opacity 0.2s;display:block;}
+.ep-card:hover .ep-thumb img,.ep-card.playing .ep-thumb img{opacity:1;}
+.ep-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:34px;height:34px;background:rgba(232,198,64,0.92);border-radius:50%;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity 0.2s;}
+.ep-play svg{width:12px;height:12px;fill:#08090f;margin-left:2px;}
+.ep-card:hover .ep-play,.ep-card.playing .ep-play{opacity:1;}
+.ep-body{padding:0.48rem 0.62rem 0.6rem;}
+.ep-num{font-family:'Barlow Condensed',sans-serif;font-size:0.63rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:0.12rem;}
+.ep-name{font-size:0.74rem;color:var(--text);line-height:1.32;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+
+/* SEARCH PAGE */
+.search-page-inner{max-width:1200px;margin:0 auto;padding:2rem 1.5rem;}
+.search-page-title{font-family:'Bebas Neue',sans-serif;font-size:2rem;letter-spacing:2px;margin-bottom:0.25rem;}
+.search-info{color:var(--muted);font-size:0.83rem;margin-bottom:1.4rem;}
+.search-big{position:relative;margin-bottom:1.6rem;}
+.search-big input{width:100%;background:var(--card);border:1px solid rgba(232,198,64,0.18);color:var(--text);font-family:'Barlow',sans-serif;font-size:1.05rem;padding:0.95rem 1.1rem 0.95rem 3rem;border-radius:10px;transition:all 0.2s;}
+.search-big input::placeholder{color:var(--muted);}
+.search-big input:focus{outline:none;border-color:rgba(232,198,64,0.45);background:var(--card2);}
+.search-big-icon{position:absolute;left:1rem;top:50%;transform:translateY(-50%);color:var(--muted);}
+.search-big-icon svg{width:18px;height:18px;display:block;}
+.search-empty{text-align:center;padding:4rem 1rem;color:var(--muted);}
+.search-empty-emoji{font-size:2.5rem;margin-bottom:0.8rem;opacity:0.4;}
+
+/* FILM */
+.film-wrap{padding:1.4rem;}
+.film-card{max-width:390px;background:var(--card);border:1px solid rgba(232,198,64,0.18);border-radius:10px;overflow:hidden;cursor:pointer;transition:all 0.24s;}
+.film-card:hover{border-color:var(--gold);transform:translateY(-3px);}
+.film-thumb{aspect-ratio:16/9;position:relative;overflow:hidden;background:#0a0f1e;}
+.film-thumb img{width:100%;height:100%;object-fit:cover;opacity:0.72;display:block;}
+.film-play-btn{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:58px;height:58px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;}
+.film-play-btn svg{width:22px;height:22px;fill:#08090f;margin-left:4px;}
+.film-body{padding:1rem 1.2rem;}
+.film-badge{font-family:'Barlow Condensed',sans-serif;font-size:0.67rem;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:0.3rem;}
+.film-title{font-family:'Bebas Neue',sans-serif;font-size:1.45rem;letter-spacing:1px;}
+
+/* PLAYER MODAL */
+#player-modal{display:none;position:fixed;inset:0;z-index:300;background:rgba(0,0,0,0.96);flex-direction:column;align-items:center;justify-content:center;padding:1rem;}
+#player-modal.active{display:flex;}
+.modal-close{position:absolute;top:1rem;right:1rem;background:rgba(255,255,255,0.1);border:none;color:var(--text);width:40px;height:40px;border-radius:50%;font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all 0.2s;}
+.modal-close:hover{background:rgba(255,255,255,0.2);}
+.modal-wrap{width:100%;max-width:960px;position:relative;padding-bottom:min(56.25%,calc(100svh - 200px));background:#000;border-radius:8px;overflow:hidden;}
+.modal-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:none;}
+.modal-info{width:100%;max-width:960px;margin-top:0.65rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;}
+.modal-label{font-family:'Barlow Condensed',sans-serif;font-size:0.7rem;letter-spacing:2px;text-transform:uppercase;color:var(--gold);}
+.modal-title{font-size:0.87rem;color:var(--muted);margin-top:0.1rem;}
+.modal-right{display:flex;align-items:center;gap:0.75rem;flex-shrink:0;}
+.modal-next{background:var(--gold);color:#08090f;border:none;font-family:'Barlow Condensed',sans-serif;font-size:0.76rem;letter-spacing:1.5px;text-transform:uppercase;font-weight:600;padding:0.48rem 1.1rem;border-radius:5px;cursor:pointer;transition:all 0.2s;}
+.modal-next:hover{background:var(--gold2);}
+.modal-next:disabled{opacity:0.3;cursor:not-allowed;}
+
+/* AUTO-NEXT COUNTDOWN OVERLAY */
+#autonext-overlay{
+  display:none;position:absolute;bottom:0;left:0;right:0;
+  background:linear-gradient(0deg,rgba(0,0,0,0.92) 0%,transparent 100%);
+  padding:1.5rem 1.5rem 1.2rem;
+  flex-direction:column;align-items:flex-end;gap:0.6rem;
+  border-radius:0 0 8px 8px;
+}
+#autonext-overlay.active{display:flex;}
+.autonext-label{font-family:'Barlow Condensed',sans-serif;font-size:0.78rem;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.7);}
+.autonext-title{font-size:0.92rem;color:var(--text);text-align:right;max-width:300px;line-height:1.3;}
+.autonext-bar-wrap{width:220px;height:3px;background:rgba(255,255,255,0.15);border-radius:3px;overflow:hidden;}
+.autonext-bar{height:100%;background:var(--gold);width:100%;transform-origin:left;transition:none;}
+.autonext-actions{display:flex;gap:0.6rem;}
+.autonext-cancel{background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.15);color:var(--text);font-family:'Barlow Condensed',sans-serif;font-size:0.74rem;letter-spacing:1px;text-transform:uppercase;padding:0.4rem 0.9rem;border-radius:4px;cursor:pointer;transition:all 0.2s;}
+.autonext-cancel:hover{background:rgba(255,255,255,0.2);}
+.autonext-now{background:var(--gold);color:#08090f;border:none;font-family:'Barlow Condensed',sans-serif;font-size:0.74rem;letter-spacing:1px;text-transform:uppercase;font-weight:700;padding:0.4rem 0.9rem;border-radius:4px;cursor:pointer;transition:all 0.2s;}
+.autonext-now:hover{background:var(--gold2);}
+.autonext-countdown{font-family:'Bebas Neue',sans-serif;font-size:1.2rem;color:var(--gold);min-width:24px;text-align:center;}
+
+/* STATES */
+.loading-box{display:flex;align-items:center;gap:1rem;padding:2.5rem 1.5rem;color:var(--muted);font-size:0.88rem;}
+.spinner{width:17px;height:17px;border:2px solid var(--border);border-top-color:var(--gold);border-radius:50%;animation:spin 0.8s linear infinite;flex-shrink:0;}
+@keyframes spin{to{transform:rotate(360deg);}}
+.error-box{margin:1.5rem;padding:1.1rem 1.4rem;background:rgba(255,70,70,0.06);border:1px solid rgba(255,70,70,0.18);border-radius:8px;color:#ff8888;font-size:0.83rem;line-height:1.7;}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px);}to{opacity:1;transform:translateY(0);}}
+
+/* RESPONSIVE */
+@media(max-width:640px){
+  .nav-links{display:none;}
+  .header-search{display:none;}
+  .hamburger{display:flex;}
+  .mobile-menu{display:flex;}
+  .ep-count-badge{display:none;}
+}
+@media(min-width:641px){.mobile-menu{display:none!important;}}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo" onclick="goHome()">Inazuma<span>TV</span></div>
+  <div class="header-search">
+    <span class="hsi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></span>
+    <input type="text" placeholder="Rechercher un épisode…" id="hdr-search" oninput="onHdrSearch(this.value)" onfocus="goSearch()">
+  </div>
+  <nav class="nav-links">
+    <button class="nav-btn" onclick="goHome()">Accueil</button>
+    <button class="nav-btn" onclick="goEpisodes('s1')">S1</button>
+    <button class="nav-btn" onclick="goEpisodes('s2')">S2</button>
+    <button class="nav-btn" onclick="goEpisodes('s3')">S3</button>
+    <button class="nav-btn" onclick="goEpisodes('go1')">GO S1</button>
+    <button class="nav-btn" onclick="goEpisodes('go2')">GO S2</button>
+    <button class="nav-btn" onclick="goEpisodes('film')">Film</button>
+    <button class="nav-btn" onclick="goSearch()">🔍</button>
+  </nav>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mob-menu">
+  <div class="mob-search">
+    <span class="mob-si"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></span>
+    <input type="text" placeholder="Rechercher…" id="mob-search" oninput="onMobSearch(this.value)">
+  </div>
+  <button class="mob-btn" onclick="mobileNav('home')">Accueil</button>
+  <button class="mob-btn" onclick="mobileNav('s1')">Saison 1</button>
+  <button class="mob-btn" onclick="mobileNav('s2')">Saison 2</button>
+  <button class="mob-btn" onclick="mobileNav('s3')">Saison 3</button>
+  <button class="mob-btn" onclick="mobileNav('go1')">GO — Saison 1</button>
+  <button class="mob-btn" onclick="mobileNav('go2')">GO — Saison 2</button>
+  <button class="mob-btn" onclick="mobileNav('film')">Le Film</button>
+</div>
+
+<!-- PAGE HOME -->
+<div class="page active" id="page-home">
+  <div class="home-hero">
+    <div class="hero-bg"></div><div class="hero-lines"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">⚡ Streaming VF gratuit</div>
+      <h1 class="hero-title"><em>Inazuma</em><span class="eleven">Eleven</span></h1>
+      <p class="hero-sub">Retrouve tous les épisodes et saisons d'Inazuma Eleven en version française, directement depuis YouTube.</p>
+      <div class="hero-stats">
+        <div class="hero-stat"><div class="hero-stat-num">5</div><div class="hero-stat-label">Saisons</div></div>
+        <div class="hero-stat"><div class="hero-stat-num">207+</div><div class="hero-stat-label">Épisodes</div></div>
+        <div class="hero-stat"><div class="hero-stat-num">1</div><div class="hero-stat-label">Film</div></div>
+      </div>
+      <div class="hero-cta">
+        <button class="btn-gold" onclick="goEpisodes('s1')">▶ Commencer depuis le début</button>
+        <button class="btn-ghost" onclick="goSearch()">🔍 Rechercher</button>
+      </div>
+      <div id="resume-banner"></div>
+    </div>
+  </div>
+  <div class="home-series">
+    <div class="section-label">Toutes les saisons</div>
+    <h2 class="section-title">Choisir une saison</h2>
+    <div class="series-grid" id="series-grid"></div>
+  </div>
+</div>
+
+<!-- PAGE EPISODES -->
+<div class="page" id="page-episodes">
+  <div class="eps-hero">
+    <div class="eps-hero-inner">
+      <div class="eps-title-row">
+        <div>
+          <div id="eps-title" class="eps-main-title"></div>
+          <div id="eps-sub" class="eps-main-sub"></div>
+        </div>
+        <div class="ep-count-badge" id="eps-count">—</div>
+      </div>
+      <div class="stabs" id="stabs">
+        <button class="stab" onclick="switchTab('s1',this)">Saison 1</button>
+        <button class="stab" onclick="switchTab('s2',this)">Saison 2</button>
+        <button class="stab" onclick="switchTab('s3',this)">Saison 3</button>
+        <button class="stab" onclick="switchTab('go1',this)">GO — S1</button>
+        <button class="stab" onclick="switchTab('go2',this)">GO — S2</button>
+        <button class="stab" onclick="switchTab('film',this)">Le Film</button>
+      </div>
+    </div>
+  </div>
+  <div id="eps-body"></div>
+</div>
+
+<!-- PAGE SEARCH -->
+<div class="page" id="page-search">
+  <div class="search-page-inner">
+    <h2 class="search-page-title">Recherche</h2>
+    <div class="search-big">
+      <span class="search-big-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></span>
+      <input type="text" id="search-input" placeholder="Titre, numéro d'épisode, saison…" oninput="runSearch(this.value)">
+    </div>
+    <div class="search-info" id="search-info">Tape un mot-clé pour chercher parmi tous les épisodes.</div>
+    <div id="search-results"></div>
+  </div>
+</div>
+
+<!-- PLAYER MODAL -->
+<div id="player-modal">
+  <button class="modal-close" onclick="closePlayer()">✕</button>
+  <div class="modal-wrap" id="modal-wrap">
+    <iframe id="yt-iframe" allowfullscreen allow="autoplay; encrypted-media"></iframe>
+    <!-- AUTO-NEXT OVERLAY -->
+    <div id="autonext-overlay">
+      <div class="autonext-label">Prochain épisode dans</div>
+      <div style="display:flex;align-items:center;gap:0.75rem;">
+        <div class="autonext-bar-wrap"><div class="autonext-bar" id="autonext-bar"></div></div>
+        <div class="autonext-countdown" id="autonext-countdown">10</div>
+      </div>
+      <div class="autonext-title" id="autonext-next-title"></div>
+      <div class="autonext-actions">
+        <button class="autonext-cancel" onclick="cancelAutoNext()">Annuler</button>
+        <button class="autonext-now" onclick="playNext()">Suivant ▶</button>
+      </div>
+    </div>
+  </div>
+  <div class="modal-info">
+    <div>
+      <div class="modal-label" id="modal-label"></div>
+      <div class="modal-title" id="modal-title"></div>
+    </div>
+    <div class="modal-right">
+      <button class="modal-next" id="modal-next" onclick="playNext()">Épisode suivant ▶</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ── CONFIG ──
+const API_KEY = 'AIzaSyAbKUw7w9-POquR-9UHe23kw_J0dnMYdLI';
+const AUTONEXT_DELAY = 10; // secondes avant passage automatique
+
+const SEASONS = {
+  s1:  {label:'Saison 1',      sub:'Inazuma Eleven',    playlist:'PL-agMfFcC2K2qcmViVR7WrOPe-BSsZ47T', color:'linear-gradient(90deg,#e8c640,#f5d96a)', tag:'Série originale · 2008', eps:'26 épisodes', desc:'Mark Evans forme une équipe pour défendre son école dans des matchs épiques.'},
+  s2:  {label:'Saison 2',      sub:'Inazuma Eleven',    playlist:'PL-agMfFcC2K3W2kvefPuI3Gw0qyxy6xBF', color:'linear-gradient(90deg,#3a8fff,#6fb3ff)', tag:'Série originale · 2009', eps:'33 épisodes', desc:'La Football Frontier nationale — Raimon affronte les meilleures équipes du pays.'},
+  s3:  {label:'Saison 3',      sub:'Inazuma Eleven',    playlist:'PLhVExCEQORGjQlazpBS0EjedEoO9TtKdo',  color:'linear-gradient(90deg,#e05c3a,#f59070)', tag:'Série originale · 2010', eps:'50 épisodes', desc:'La Football Frontier Internationale — le Japon contre le monde entier.'},
+  go1: {label:'GO — Saison 1', sub:'Inazuma Eleven GO', playlist:'PL7l3v3yLlrnw-n5nhkFzXcaQdEE48cZ1M', color:'linear-gradient(90deg,#9d5cff,#c49aff)', tag:'Inazuma GO · 2011', eps:'47 épisodes', desc:'10 ans plus tard, une nouvelle génération tente de sauver le football.'},
+  go2: {label:'GO — Saison 2', sub:'Inazuma Eleven GO', playlist:'PL7l3v3yLlrnzaLoY36K-ncNw_d9-WAl1Z',  color:'linear-gradient(90deg,#3acfb4,#7ae8d5)', tag:'Inazuma GO · 2012', eps:'51 épisodes', desc:'Chrono Stone — les joueurs voyagent dans le temps pour sauver le football.'},
+  film:{label:'Le Film',       sub:'Inazuma Eleven GO', playlist:'PL7l3v3yLlrnyxqjDXVccxARTewsBzaa5j',  color:'linear-gradient(90deg,#e8c640,#3a8fff)', tag:'Long-métrage · 2013', eps:'Film',        desc:"L'aventure ultime d'Inazuma Eleven GO sur grand écran."},
+};
+
+// ── STORAGE ──
+const LS_KEY = 'inazumatv_progress';
+function getProgress(){ try{ return JSON.parse(localStorage.getItem(LS_KEY))||{}; }catch(e){ return {}; } }
+function saveProgress(key,idx,videoId,title,thumb){
+  try{
+    const p=getProgress();
+    p[key]={idx,videoId,title,thumb,ts:Date.now()};
+    p._last=key;
+    localStorage.setItem(LS_KEY,JSON.stringify(p));
+  }catch(e){}
+}
+function markWatched(key,idx){
+  try{
+    const p=getProgress();
+    if(!p._watched) p._watched={};
+    if(!p._watched[key]) p._watched[key]=[];
+    if(!p._watched[key].includes(idx)) p._watched[key].push(idx);
+    localStorage.setItem(LS_KEY,JSON.stringify(p));
+  }catch(e){}
+}
+function getWatched(key){ try{ const p=getProgress(); return (p._watched&&p._watched[key])||[]; }catch(e){ return []; } }
+
+// ── STATE ──
+const cache={};
+let currentSeason=null, currentEpIdx=-1;
+let allSearchData=[];
+let autoNextTimer=null, autoNextInterval=null;
+
+// ── AUTO-NEXT ──
+// Since YouTube iframes block postMessage for ended events, we use a time-based approach:
+// We detect when the iframe URL changes (user navigates to next) OR we show the overlay
+// after a fixed delay (simulating end-of-video). We use the YouTube IFrame API.
+
+function startAutoNextCountdown(){
+  const overlay=document.getElementById('autonext-overlay');
+  const bar=document.getElementById('autonext-bar');
+  const countdown=document.getElementById('autonext-countdown');
+  const nextTitle=document.getElementById('autonext-next-title');
+
+  if(!currentSeason || currentEpIdx<0) return;
+  const items=cache[currentSeason];
+  if(!items || currentEpIdx>=items.length-1) return;
+
+  const nextIdx=currentEpIdx+1;
+  const nextSn=items[nextIdx].snippet;
+  const nextTitleText=nextSn.title||('Épisode '+(nextIdx+1));
+  nextTitle.textContent='Épisode '+(nextIdx+1)+' — '+nextTitleText;
+
+  let remaining=AUTONEXT_DELAY;
+  countdown.textContent=remaining;
+  bar.style.transition='none';
+  bar.style.width='100%';
+
+  overlay.classList.add('active');
+
+  // animate bar shrinking
+  requestAnimationFrame(()=>{
+    requestAnimationFrame(()=>{
+      bar.style.transition='width '+AUTONEXT_DELAY+'s linear';
+      bar.style.width='0%';
+    });
+  });
+
+  autoNextInterval=setInterval(()=>{
+    remaining--;
+    countdown.textContent=remaining;
+    if(remaining<=0){
+      cancelAutoNext();
+      playNext();
+    }
+  },1000);
+}
+
+function cancelAutoNext(){
+  clearInterval(autoNextInterval);
+  clearTimeout(autoNextTimer);
+  autoNextInterval=null; autoNextTimer=null;
+  document.getElementById('autonext-overlay').classList.remove('active');
+}
+
+// ── HOME ──
+function buildSeriesGrid(){
+  const p=getProgress();
+  const grid=document.getElementById('series-grid');
+  const keys=['s1','s2','s3','go1','go2','film'];
+  grid.innerHTML='';
+  keys.forEach(key=>{
+    const s=SEASONS[key];
+    const prog=p[key];
+    const card=document.createElement('div');
+    card.className='series-card';
+    card.onclick=()=>goEpisodes(key);
+    card.innerHTML=
+      (prog?'<div class="sc-progress">En cours</div>':'')+
+      '<div class="sc-accent" style="background:'+s.color+'"></div>'+
+      '<div class="sc-body">'+
+        '<div class="sc-tag">'+s.tag+'</div>'+
+        '<div class="sc-title">'+s.label+'</div>'+
+        '<div class="sc-desc">'+s.desc+'</div>'+
+        '<div class="sc-footer">'+
+          '<div class="sc-eps">'+s.eps+'</div>'+
+          '<div class="sc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>'+
+        '</div>'+
+      '</div>';
+    grid.appendChild(card);
+  });
+}
+
+function buildResumeBanner(){
+  const p=getProgress();
+  const lastKey=p._last;
+  const banner=document.getElementById('resume-banner');
+  if(!lastKey||!p[lastKey]){ banner.style.display='none'; return; }
+  const prog=p[lastKey];
+  const s=SEASONS[lastKey];
+  banner.style.display='block';
+  banner.innerHTML=
+    '<div class="resume-card" onclick="resumeWatch(\''+lastKey+'\')">'+
+      '<div class="resume-icon">▶️</div>'+
+      '<div class="resume-text">'+
+        '<div class="resume-label">Reprendre où tu t\'es arrêté</div>'+
+        '<div class="resume-title">'+prog.title+'</div>'+
+        '<div class="resume-sub">'+s.label+' · Épisode '+(prog.idx+1)+'</div>'+
+      '</div>'+
+      '<div class="resume-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>'+
+    '</div>';
+}
+
+function resumeWatch(key){
+  const prog=getProgress()[key];
+  if(!prog) return;
+  goEpisodes(key);
+  const tryPlay=(n)=>{
+    if(cache[key]) playEp(key,prog.idx,prog.videoId,prog.title,prog.thumb);
+    else if(n>0) setTimeout(()=>tryPlay(n-1),400);
+  };
+  setTimeout(()=>tryPlay(12),300);
+}
+
+// ── NAVIGATION ──
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page-'+id).classList.add('active');
+  window.scrollTo(0,0);
+}
+function goHome(){ closeMobileMenu(); buildSeriesGrid(); buildResumeBanner(); showPage('home'); }
+function goSearch(){ closeMobileMenu(); showPage('search'); setTimeout(()=>document.getElementById('search-input').focus(),120); }
+function goEpisodes(key){ closeMobileMenu(); showPage('episodes'); switchTab(key,null); }
+function mobileNav(key){ if(key==='home') goHome(); else goEpisodes(key); }
+function toggleMenu(){ document.getElementById('mob-menu').classList.toggle('open'); }
+function closeMobileMenu(){ document.getElementById('mob-menu').classList.remove('open'); }
+
+// ── TABS ──
+function switchTab(key,btn){
+  currentSeason=key;
+  const tabKeys=['s1','s2','s3','go1','go2','film'];
+  document.querySelectorAll('.stab').forEach((t,i)=>t.classList.toggle('active',tabKeys[i]===key));
+  const s=SEASONS[key];
+  document.getElementById('eps-title').textContent=s.sub+' — '+s.label;
+  document.getElementById('eps-sub').textContent=s.desc;
+  document.getElementById('eps-count').textContent='…';
+  const body=document.getElementById('eps-body');
+  if(key==='film'){ renderFilm(body); return; }
+  if(cache[key]){ renderGrid(key,body); return; }
+  body.innerHTML='<div class="loading-box"><div class="spinner"></div>Chargement des épisodes…</div>';
+  fetchPlaylist(key);
+}
+
+function updateTabDots(){
+  const p=getProgress();
+  const tabKeys=['s1','s2','s3','go1','go2','film'];
+  document.querySelectorAll('.stab').forEach((t,i)=>{
+    const key=tabKeys[i];
+    const existing=t.querySelector('.stab-dot');
+    if(p[key]&&!existing){ const d=document.createElement('span'); d.className='stab-dot'; t.appendChild(d); }
+    else if(!p[key]&&existing) existing.remove();
+  });
+}
+
+// ── API ──
+async function fetchPlaylist(key){
+  const s=SEASONS[key];
+  let items=[],pageToken='';
+  try{
+    do{
+      const url='https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&maxResults=50&playlistId='+s.playlist+'&key='+API_KEY+(pageToken?'&pageToken='+pageToken:'');
+      const res=await fetch(url);
+      if(!res.ok){ const e=await res.json(); throw new Error(e.error?.message||'Erreur API'); }
+      const data=await res.json();
+      items=items.concat(data.items||[]);
+      pageToken=data.nextPageToken||'';
+    }while(pageToken);
+    cache[key]=items.filter(item=>{
+      const t=item.snippet?.title||'';
+      const v=item.snippet?.resourceId?.videoId;
+      return v&&t!=='Deleted video'&&t!=='Private video';
+    });
+    if(currentSeason===key) renderGrid(key,document.getElementById('eps-body'));
+    buildSearchIndex();
+  }catch(err){
+    if(currentSeason===key){
+      document.getElementById('eps-body').innerHTML='<div class="error-box">⚠️ Impossible de charger les épisodes.<br><small>'+err.message+'</small></div>';
+      document.getElementById('eps-count').textContent='Erreur';
+    }
+  }
+}
+
+// ── RENDER ──
+function renderGrid(key,container){
+  const items=cache[key];
+  const watched=getWatched(key);
+  const p=getProgress();
+  const currentIdx=p[key]?p[key].idx:-1;
+  document.getElementById('eps-count').textContent=items.length+' épisode'+(items.length>1?'s':'');
+  updateTabDots();
+  const grid=document.createElement('div');
+  grid.className='episode-grid';
+  grid.id='grid-'+key;
+  items.forEach((item,i)=>{
+    const sn=item.snippet;
+    const vid=sn.resourceId.videoId;
+    const title=sn.title||('Épisode '+(i+1));
+    const thumb=sn.thumbnails?.medium?.url||sn.thumbnails?.default?.url||'https://img.youtube.com/vi/'+vid+'/mqdefault.jpg';
+    const card=document.createElement('div');
+    const isPlaying=(i===currentEpIdx&&currentSeason===key);
+    card.className='ep-card'+(watched.includes(i)?' watched':'')+(isPlaying?' playing':'');
+    card.id='epcard-'+key+'-'+i;
+    card.onclick=()=>playEp(key,i,vid,title,thumb);
+    card.innerHTML=
+      '<div class="ep-thumb"><img src="'+thumb+'" alt="" loading="lazy"><div class="ep-play"><svg viewBox="0 0 24 24"><path d="M5 3l14 9-14 9z"/></svg></div></div>'+
+      '<div class="ep-body"><div class="ep-num">Épisode '+(i+1)+'</div><div class="ep-name">'+title+'</div></div>';
+    grid.appendChild(card);
+  });
+  container.innerHTML='';
+  container.appendChild(grid);
+
+  // AUTO-SCROLL to current episode
+  if(currentIdx>=0 && currentSeason===key){
+    setTimeout(()=>{
+      const targetCard=document.getElementById('epcard-'+key+'-'+currentIdx);
+      if(targetCard){
+        targetCard.scrollIntoView({behavior:'smooth',block:'center'});
+      }
+    },200);
+  }
+}
+
+function renderFilm(container){
+  document.getElementById('eps-count').textContent='Film';
+  const vid='YwUX6FzHW04';
+  const title='Inazuma Eleven GO — Le Film';
+  const thumb='https://img.youtube.com/vi/'+vid+'/maxresdefault.jpg';
+  container.innerHTML=
+    '<div class="film-wrap"><div class="film-card" onclick="playFilm(\''+vid+'\',\''+title+'\',\''+thumb+'\')">'+
+    '<div class="film-thumb"><img src="'+thumb+'" alt="Le Film" onerror="this.src=\'https://img.youtube.com/vi/'+vid+'/hqdefault.jpg\'">'+
+    '<div class="film-play-btn"><svg viewBox="0 0 24 24"><path d="M5 3l14 9-14 9z"/></svg></div></div>'+
+    '<div class="film-body"><div class="film-badge">★ Long-métrage</div><div class="film-title">'+title+'</div></div>'+
+    '</div></div>';
+}
+
+// ── PLAYER ──
+function playEp(key,idx,videoId,title,thumb){
+  cancelAutoNext();
+  currentSeason=key; currentEpIdx=idx;
+  document.querySelectorAll('.ep-card.playing').forEach(c=>c.classList.remove('playing'));
+  const card=document.getElementById('epcard-'+key+'-'+idx);
+  if(card) card.classList.add('playing');
+  openModal(videoId,SEASONS[key].label+' · Épisode '+(idx+1),title);
+  const hasNext=cache[key]&&idx<cache[key].length-1;
+  document.getElementById('modal-next').disabled=!hasNext;
+  saveProgress(key,idx,videoId,title,thumb);
+  markWatched(key,idx);
+  updateTabDots();
+
+  // Start auto-next timer — triggers overlay after estimated episode length
+  // We use a YouTube player state listener via postMessage
+  setupAutoNextListener(key,idx);
+}
+
+function setupAutoNextListener(key,idx){
+  // Use YouTube IFrame API via postMessage to detect video end
+  const iframe=document.getElementById('yt-iframe');
+  // We listen for the 'onStateChange' event from YT embed
+  const handler=(e)=>{
+    if(!e.data || typeof e.data!=='string') return;
+    try{
+      const d=JSON.parse(e.data);
+      // YT state 0 = ended
+      if(d.info===0||(d.event==='onStateChange'&&d.info===0)){
+        window.removeEventListener('message',handler);
+        if(currentSeason===key&&currentEpIdx===idx){
+          startAutoNextCountdown();
+        }
+      }
+    }catch(ex){}
+  };
+  window.addEventListener('message',handler);
+  // Store handler so we can remove it on close/next
+  window._ytHandler=handler;
+}
+
+function playFilm(videoId,title){
+  cancelAutoNext();
+  currentSeason=null; currentEpIdx=-1;
+  openModal(videoId,'Long-métrage',title);
+  document.getElementById('modal-next').disabled=true;
+}
+
+function openModal(videoId,label,title){
+  // enablejsapi=1 allows postMessage state events
+  document.getElementById('yt-iframe').src='https://www.youtube.com/embed/'+videoId+'?autoplay=1&rel=0&enablejsapi=1';
+  document.getElementById('modal-label').textContent=label;
+  document.getElementById('modal-title').textContent=title;
+  document.getElementById('player-modal').classList.add('active');
+  document.body.style.overflow='hidden';
+}
+
+function closePlayer(){
+  cancelAutoNext();
+  if(window._ytHandler) window.removeEventListener('message',window._ytHandler);
+  document.getElementById('yt-iframe').src='';
+  document.getElementById('player-modal').classList.remove('active');
+  document.body.style.overflow='';
+}
+
+function playNext(){
+  if(!currentSeason||currentEpIdx<0) return;
+  const items=cache[currentSeason];
+  if(!items||currentEpIdx>=items.length-1) return;
+  const next=currentEpIdx+1;
+  const sn=items[next].snippet;
+  const vid=sn.resourceId.videoId;
+  const title=sn.title||('Épisode '+(next+1));
+  const thumb=sn.thumbnails?.medium?.url||sn.thumbnails?.default?.url||'https://img.youtube.com/vi/'+vid+'/mqdefault.jpg';
+  playEp(currentSeason,next,vid,title,thumb);
+}
+
+// ── SEARCH ──
+function buildSearchIndex(){
+  allSearchData=[];
+  Object.keys(cache).forEach(key=>{
+    if(key==='film') return;
+    cache[key].forEach((item,i)=>{
+      const sn=item.snippet;
+      const vid=sn.resourceId.videoId;
+      const title=sn.title||('Épisode '+(i+1));
+      const thumb=sn.thumbnails?.medium?.url||sn.thumbnails?.default?.url||'https://img.youtube.com/vi/'+vid+'/mqdefault.jpg';
+      allSearchData.push({key,idx:i,vid,title,thumb,season:SEASONS[key].label});
+    });
+  });
+}
+
+function onHdrSearch(val){
+  if(val.trim().length>0){ goSearch(); document.getElementById('search-input').value=val; runSearch(val); }
+}
+function onMobSearch(val){
+  if(val.trim().length>0){ closeMobileMenu(); goSearch(); document.getElementById('search-input').value=val; runSearch(val); }
+}
+
+async function runSearch(query){
+  const q=query.trim().toLowerCase();
+  const info=document.getElementById('search-info');
+  const results=document.getElementById('search-results');
+  if(!q){ info.textContent='Tape un mot-clé pour chercher parmi tous les épisodes.'; results.innerHTML=''; return; }
+  const keys=['s1','s2','s3','go1','go2'];
+  const pending=keys.filter(k=>!cache[k]);
+  if(pending.length>0){
+    info.textContent='Chargement des données de recherche…';
+    await Promise.all(pending.map(k=>fetchPlaylist(k)));
+    buildSearchIndex();
+  } else if(allSearchData.length===0) buildSearchIndex();
+  const hits=allSearchData.filter(d=>
+    d.title.toLowerCase().includes(q)||
+    d.season.toLowerCase().includes(q)||
+    ('épisode '+(d.idx+1)).includes(q)||
+    String(d.idx+1)===q
+  );
+  if(hits.length===0){
+    info.textContent='Aucun résultat pour "'+query+'".';
+    results.innerHTML='<div class="search-empty"><div class="search-empty-emoji">🔍</div><p>Essaie un autre mot-clé.</p></div>';
+    return;
+  }
+  info.textContent=hits.length+' résultat'+(hits.length>1?'s':'')+' pour "'+query+'".';
+  const grid=document.createElement('div');
+  grid.className='episode-grid';
+  hits.forEach(d=>{
+    const card=document.createElement('div');
+    card.className='ep-card';
+    card.onclick=()=>{
+      goEpisodes(d.key);
+      const tryPlay=(n)=>{ if(cache[d.key]) playEp(d.key,d.idx,d.vid,d.title,d.thumb); else if(n>0) setTimeout(()=>tryPlay(n-1),350); };
+      setTimeout(()=>tryPlay(12),300);
+    };
+    card.innerHTML=
+      '<div class="ep-thumb"><img src="'+d.thumb+'" alt="" loading="lazy"><div class="ep-play"><svg viewBox="0 0 24 24"><path d="M5 3l14 9-14 9z"/></svg></div></div>'+
+      '<div class="ep-body"><div class="ep-num">'+d.season+' · Ép. '+(d.idx+1)+'</div><div class="ep-name">'+d.title+'</div></div>';
+    grid.appendChild(card);
+  });
+  results.innerHTML='';
+  results.appendChild(grid);
+}
+
+// ── KEYBOARD ──
+document.addEventListener('keydown',e=>{ if(e.key==='Escape') closePlayer(); });
+
+// ── INIT ──
+buildSeriesGrid();
+buildResumeBanner();
+fetchPlaylist('s1');
+</script>
+</body>
+</html>
